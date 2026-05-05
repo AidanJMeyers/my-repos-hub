@@ -157,11 +157,11 @@ window.LANG_COLORS = {
   SAS:        "#B34936"
 };
 
-// Category accent colors for the card top-border + tag
+// Category accent colors — blue-forward palette anchored on the brand color #004a79
 window.CATEGORY_COLORS = {
-  "Study & Exam Prep": { accent: "#4f46e5", soft: "#eef2ff" },
-  "Tutoring":          { accent: "#0891b2", soft: "#ecfeff" },
-  "Research":          { accent: "#059669", soft: "#ecfdf5" },
-  "Tools":             { accent: "#d97706", soft: "#fffbeb" },
-  "Advocacy":          { accent: "#db2777", soft: "#fdf2f8" }
+  "Study & Exam Prep": { accent: "#004a79", soft: "#eaf2f9" },  /* primary brand blue */
+  "Tutoring":          { accent: "#1c628f", soft: "#e6effa" },  /* mid blue — ATS lane */
+  "Research":          { accent: "#0d6e6e", soft: "#e0f2f1" },  /* deep teal — Melaram lane */
+  "Tools":             { accent: "#6b46c1", soft: "#f1ecfb" },  /* violet complement */
+  "Advocacy":          { accent: "#be185d", soft: "#fce7f0" }   /* rose accent */
 };

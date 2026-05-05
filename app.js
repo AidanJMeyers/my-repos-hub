@@ -113,4 +113,8 @@
 
   search.addEventListener("input", render);
   render();
+
+  // Footer year
+  const yr = document.getElementById("yr");
+  if (yr) yr.textContent = new Date().getFullYear();
 })();
