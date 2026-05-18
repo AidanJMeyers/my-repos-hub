@@ -86,16 +86,22 @@
       const cat = catColors[r.category] || { accent: "#4f46e5", soft: "#eef2ff" };
       const langDot = r.language && langColors[r.language] ? langColors[r.language] : "#94a3b8";
       const liveBtn = r.liveUrl
-        ? `<a class="btn primary" href="${r.liveUrl}" target="_blank" rel="noopener">Live Site →</a>`
+        ? `<a class="btn primary" href="${r.liveUrl}" target="_blank" rel="noopener">${r.private ? "Private Site →" : "Live Site →"}</a>`
         : `<a class="btn" aria-disabled="true" style="opacity:.55;cursor:not-allowed;pointer-events:none">No live site</a>`;
+      const privateBadge = r.private
+        ? `<span class="badge-private" title="Private repo — requires GitHub access">
+             <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><path fill="currentColor" d="M4 4a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 7.5v6A1.5 1.5 0 0 1 12.5 15h-9A1.5 1.5 0 0 1 2 13.5v-6A1.5 1.5 0 0 1 3.5 6H4V4Zm1.5 2h5V4a2.5 2.5 0 1 0-5 0v2Z"/></svg>
+             Private
+           </span>` : "";
       return `
-        <article class="card" style="--card-accent:${cat.accent};--card-accent-soft:${cat.soft};">
+        <article class="card${r.private ? " is-private" : ""}" style="--card-accent:${cat.accent};--card-accent-soft:${cat.soft};">
           <div class="card-head">
             <h3 class="card-title">${escapeHtml(r.name)}</h3>
             <span class="card-cat">${escapeHtml(r.category)}</span>
           </div>
           <p class="card-desc">${escapeHtml(r.description)}</p>
           <div class="card-meta">
+            ${privateBadge}
             ${r.language ? `<span class="lang"><span class="lang-dot" style="background:${langDot}"></span>${escapeHtml(r.language)}</span>` : ""}
             <span title="Last pushed">Updated ${fmtDate(r.pushedAt)}</span>
           </div>

@@ -1,14 +1,85 @@
 // Repository data — sorted by most recently pushed.
-// Categories and descriptions are curated; everything else comes from the GitHub API.
+// Categories, descriptions, and private flags are curated; everything else mirrors the GitHub API.
 window.REPOS = [
+  {
+    name: "breathe-cc-documentation",
+    description: "Public documentation site for the BREATHE-CC pediatric respiratory cohort study at the Melaram Lab — protocol, methods, and team-facing references.",
+    category: "Research",
+    language: "JavaScript",
+    pushedAt: "2026-05-18T09:44:16Z",
+    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-documentation",
+    liveUrl: "https://aidanjmeyers.github.io/breathe-cc-documentation/",
+    private: false
+  },
+  {
+    name: "breathe-cc-data-summary",
+    description: "Private interim data summary for the BREATHE-CC cohort study — internal reporting only.",
+    category: "Research",
+    language: null,
+    pushedAt: "2026-05-18T09:20:06Z",
+    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-data-summary",
+    liveUrl: "",
+    private: true
+  },
+  {
+    name: "breathe-cc-comp-dashboard",
+    description: "Private participant compensation & enrollment dashboard for the BREATHE-CC cohort study. Authenticated access only.",
+    category: "Research",
+    language: "Python",
+    pushedAt: "2026-05-18T08:52:28Z",
+    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-comp-dashboard",
+    liveUrl: "https://aidanjmeyers.github.io/breathe-cc-comp-dashboard/",
+    private: true
+  },
+  {
+    name: "ap-csp-review",
+    description: "AP Computer Science Principles review dashboard built for an ATS tutoring client — concept walkthroughs and practice items.",
+    category: "Tutoring",
+    language: "JavaScript",
+    pushedAt: "2026-05-14T01:56:47Z",
+    repoUrl: "https://github.com/AidanJMeyers/ap-csp-review",
+    liveUrl: "https://aidanjmeyers.github.io/ap-csp-review/",
+    private: false
+  },
+  {
+    name: "south-texas-aq-pipeline",
+    description: "Python data pipeline for the South Texas Air Quality ML Analysis project — TCEQ/EPA ingestion, weather merge, and ML feature prep.",
+    category: "Research",
+    language: "Python",
+    pushedAt: "2026-05-14T00:15:13Z",
+    repoUrl: "https://github.com/AidanJMeyers/south-texas-aq-pipeline",
+    liveUrl: "https://aidanjmeyers.github.io/south-texas-aq-pipeline/",
+    private: false
+  },
+  {
+    name: "ats-website",
+    description: "Source for affordabletutoringsolutions.org — the public-facing website for Affordable Tutoring Solutions, Inc.",
+    category: "Tools",
+    language: null,
+    pushedAt: "2026-05-11T18:01:35Z",
+    repoUrl: "https://github.com/AidanJMeyers/ats-website",
+    liveUrl: "https://affordabletutoringsolutions.org",
+    private: false
+  },
   {
     name: "bch-final-prep",
     description: "Interactive study dashboard for the Biochemistry final exam — concept maps, practice problems, and visual reviews of metabolism and enzyme kinetics.",
     category: "Study & Exam Prep",
     language: "JavaScript",
-    pushedAt: "2026-05-03T22:26:59Z",
+    pushedAt: "2026-05-05T13:07:44Z",
     repoUrl: "https://github.com/AidanJMeyers/bch-final-prep",
-    liveUrl: "https://aidanjmeyers.github.io/bch-final-prep/"
+    liveUrl: "https://aidanjmeyers.github.io/bch-final-prep/",
+    private: false
+  },
+  {
+    name: "my-repos-hub",
+    description: "This site — a single landing page indexing every repository on my GitHub.",
+    category: "Tools",
+    language: "CSS",
+    pushedAt: "2026-05-05T11:07:20Z",
+    repoUrl: "https://github.com/AidanJMeyers/my-repos-hub",
+    liveUrl: "https://aidanjmeyers.github.io/my-repos-hub/",
+    private: false
   },
   {
     name: "psychoactive-examIV",
@@ -17,7 +88,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-05-03T19:42:48Z",
     repoUrl: "https://github.com/AidanJMeyers/psychoactive-examIV",
-    liveUrl: "https://aidanjmeyers.github.io/psychoactive-examIV/"
+    liveUrl: "https://aidanjmeyers.github.io/psychoactive-examIV/",
+    private: false
   },
   {
     name: "Bio-EOC-Prep",
@@ -26,7 +98,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-05-03T19:17:59Z",
     repoUrl: "https://github.com/AidanJMeyers/Bio-EOC-Prep",
-    liveUrl: "https://aidanjmeyers.github.io/Bio-EOC-Prep/"
+    liveUrl: "https://aidanjmeyers.github.io/Bio-EOC-Prep/",
+    private: false
   },
   {
     name: "Geometry-EOC-Prep",
@@ -35,16 +108,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-05-03T18:54:11Z",
     repoUrl: "https://github.com/AidanJMeyers/Geometry-EOC-Prep",
-    liveUrl: "https://aidanjmeyers.github.io/Geometry-EOC-Prep/"
-  },
-  {
-    name: "south-texas-aq-pipeline",
-    description: "Python data pipeline for the South Texas Air Quality ML Analysis project — TCEQ/EPA ingestion, weather merge, and ML feature prep.",
-    category: "Research",
-    language: "Python",
-    pushedAt: "2026-04-29T17:11:07Z",
-    repoUrl: "https://github.com/AidanJMeyers/south-texas-aq-pipeline",
-    liveUrl: "https://aidanjmeyers.github.io/south-texas-aq-pipeline/"
+    liveUrl: "https://aidanjmeyers.github.io/Geometry-EOC-Prep/",
+    private: false
   },
   {
     name: "connor-ged",
@@ -53,7 +118,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-04-29T03:55:35Z",
     repoUrl: "https://github.com/AidanJMeyers/connor-ged",
-    liveUrl: "https://aidanjmeyers.github.io/connor-ged/"
+    liveUrl: "https://aidanjmeyers.github.io/connor-ged/",
+    private: false
   },
   {
     name: "south-texas-aq-results",
@@ -62,7 +128,8 @@ window.REPOS = [
     language: null,
     pushedAt: "2026-04-29T02:18:53Z",
     repoUrl: "https://github.com/AidanJMeyers/south-texas-aq-results",
-    liveUrl: ""
+    liveUrl: "",
+    private: false
   },
   {
     name: "pchem-final",
@@ -71,7 +138,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-04-29T01:59:26Z",
     repoUrl: "https://github.com/AidanJMeyers/pchem-final",
-    liveUrl: "https://aidanjmeyers.github.io/pchem-final/"
+    liveUrl: "https://aidanjmeyers.github.io/pchem-final/",
+    private: false
   },
   {
     name: "pchem-exam4",
@@ -80,7 +148,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-04-26T15:28:23Z",
     repoUrl: "https://github.com/AidanJMeyers/pchem-exam4",
-    liveUrl: "https://aidanjmeyers.github.io/pchem-exam4/"
+    liveUrl: "https://aidanjmeyers.github.io/pchem-exam4/",
+    private: false
   },
   {
     name: "bch-exam-4",
@@ -89,7 +158,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-04-23T14:20:53Z",
     repoUrl: "https://github.com/AidanJMeyers/bch-exam-4",
-    liveUrl: "https://aidanjmeyers.github.io/bch-exam-4/"
+    liveUrl: "https://aidanjmeyers.github.io/bch-exam-4/",
+    private: false
   },
   {
     name: "MA-Pilot-Exam23",
@@ -98,7 +168,8 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-04-23T00:55:31Z",
     repoUrl: "https://github.com/AidanJMeyers/MA-Pilot-Exam23",
-    liveUrl: "https://aidanjmeyers.github.io/MA-Pilot-Exam23/"
+    liveUrl: "https://aidanjmeyers.github.io/MA-Pilot-Exam23/",
+    private: false
   },
   {
     name: "ats-email-center",
@@ -107,7 +178,8 @@ window.REPOS = [
     language: "TypeScript",
     pushedAt: "2026-04-20T02:01:38Z",
     repoUrl: "https://github.com/AidanJMeyers/ats-email-center",
-    liveUrl: "https://aidanjmeyers.github.io/ats-email-center/"
+    liveUrl: "https://aidanjmeyers.github.io/ats-email-center/",
+    private: false
   },
   {
     name: "MA-chem-exam3",
@@ -116,16 +188,18 @@ window.REPOS = [
     language: "JavaScript",
     pushedAt: "2026-04-19T16:47:23Z",
     repoUrl: "https://github.com/AidanJMeyers/MA-chem-exam3",
-    liveUrl: "https://aidanjmeyers.github.io/MA-chem-exam3/"
+    liveUrl: "https://aidanjmeyers.github.io/MA-chem-exam3/",
+    private: false
   },
   {
     name: "c4c-posters-for-change",
-    description: "Posters-for-Change campaign site for Chemists for Change — advocacy and outreach materials.",
+    description: "Posters-for-Change campaign site for Counselors for Change — advocacy and outreach materials.",
     category: "Advocacy",
     language: "JavaScript",
     pushedAt: "2026-04-15T02:02:53Z",
     repoUrl: "https://github.com/AidanJMeyers/c4c-posters-for-change",
-    liveUrl: "https://aidanjmeyers.github.io/c4c-posters-for-change/"
+    liveUrl: "https://aidanjmeyers.github.io/c4c-posters-for-change/",
+    private: false
   },
   {
     name: "honors-thesis-dashboard",
@@ -134,16 +208,8 @@ window.REPOS = [
     language: "HTML",
     pushedAt: "2026-04-13T19:18:58Z",
     repoUrl: "https://github.com/AidanJMeyers/honors-thesis-dashboard",
-    liveUrl: "https://aidanjmeyers.github.io/honors-thesis-dashboard/"
-  },
-  {
-    name: "my-repos-hub",
-    description: "This site — a single landing page for every repository on my GitHub.",
-    category: "Tools",
-    language: "HTML",
-    pushedAt: "2026-05-05T10:42:53Z",
-    repoUrl: "https://github.com/AidanJMeyers/my-repos-hub",
-    liveUrl: "https://aidanjmeyers.github.io/my-repos-hub/"
+    liveUrl: "https://aidanjmeyers.github.io/honors-thesis-dashboard/",
+    private: false
   }
 ];
 
