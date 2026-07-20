@@ -2,6 +2,46 @@
 // Categories, descriptions, and private flags are curated; everything else mirrors the GitHub API.
 window.REPOS = [
   {
+    name: "coastal-bend-aq",
+    description: "Coastal Bend Air Quality Pipeline — reproducible TCEQ TAMIS ingest for the 11-county Coastal Bend region (2015–2025). Melaram Lab, PI Dr. Rajesh Melaram.",
+    category: "Research",
+    language: "Python",
+    pushedAt: "2026-07-20T17:25:44Z",
+    repoUrl: "https://github.com/AidanJMeyers/coastal-bend-aq",
+    liveUrl: "https://aidanjmeyers.github.io/coastal-bend-aq/",
+    private: false
+  },
+  {
+    name: "c4c-strategic-planning",
+    description: "Real-time multi-user feedback board for the Counselors for Change board's strategic planning session — vanilla JS + Supabase backend.",
+    category: "Advocacy",
+    language: "HTML",
+    pushedAt: "2026-07-14T23:44:39Z",
+    repoUrl: "https://github.com/AidanJMeyers/c4c-strategic-planning",
+    liveUrl: "https://aidanjmeyers.github.io/c4c-strategic-planning/",
+    private: false
+  },
+  {
+    name: "MCAT-dashboard",
+    description: "Content-complete interactive MCAT study dashboard covering all seven disciplines — reviewed / confidence / notes per block, built from Kaplan MCAT Review materials.",
+    category: "Study & Exam Prep",
+    language: "JavaScript",
+    pushedAt: "2026-06-24T13:05:25Z",
+    repoUrl: "https://github.com/AidanJMeyers/MCAT-dashboard",
+    liveUrl: "https://aidanjmeyers.github.io/MCAT-dashboard/",
+    private: false
+  },
+  {
+    name: "aa-apps-tracking",
+    description: "Master's Anesthesiologist Assistant program application tracker for the 2026-2027 cycle — tracks 27 CAAHEP-accredited programs, prerequisites, deadlines, LORs, and essays. Data stays in-browser.",
+    category: "Tools",
+    language: "JavaScript",
+    pushedAt: "2026-05-19T04:11:08Z",
+    repoUrl: "https://github.com/AidanJMeyers/aa-apps-tracking",
+    liveUrl: "https://aidanjmeyers.github.io/aa-apps-tracking/",
+    private: false
+  },
+  {
     name: "breathe-cc-documentation",
     description: "Public documentation site for the BREATHE-CC pediatric respiratory cohort study at the Melaram Lab — protocol, methods, and team-facing references.",
     category: "Research",
@@ -26,7 +66,7 @@ window.REPOS = [
     description: "Private participant compensation & enrollment dashboard for the BREATHE-CC cohort study. Authenticated access only.",
     category: "Research",
     language: "Python",
-    pushedAt: "2026-05-18T08:52:28Z",
+    pushedAt: "2026-07-20T12:40:04Z",
     repoUrl: "https://github.com/AidanJMeyers/breathe-cc-comp-dashboard",
     liveUrl: "https://aidanjmeyers.github.io/breathe-cc-comp-dashboard/",
     private: true
@@ -46,7 +86,7 @@ window.REPOS = [
     description: "Python data pipeline for the South Texas Air Quality ML Analysis project — TCEQ/EPA ingestion, weather merge, and ML feature prep.",
     category: "Research",
     language: "Python",
-    pushedAt: "2026-05-14T00:15:13Z",
+    pushedAt: "2026-07-09T02:18:39Z",
     repoUrl: "https://github.com/AidanJMeyers/south-texas-aq-pipeline",
     liveUrl: "https://aidanjmeyers.github.io/south-texas-aq-pipeline/",
     private: false
@@ -76,7 +116,7 @@ window.REPOS = [
     description: "This site — a single landing page indexing every repository on my GitHub.",
     category: "Tools",
     language: "CSS",
-    pushedAt: "2026-05-05T11:07:20Z",
+    pushedAt: "2026-05-18T14:51:57Z",
     repoUrl: "https://github.com/AidanJMeyers/my-repos-hub",
     liveUrl: "https://aidanjmeyers.github.io/my-repos-hub/",
     private: false
