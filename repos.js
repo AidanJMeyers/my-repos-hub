@@ -52,6 +52,16 @@ window.REPOS = [
     private: false
   },
   {
+    name: "ats-portal",
+    description: "PSM Generator for Affordable Tutoring Solutions — single-page app that builds Personal Study Material assignments for SAT students, tracks practice-exam scores, and visualizes per-student domain coverage. Collaborator repo (owned by kiranshay).",
+    category: "Tools",
+    language: "HTML",
+    pushedAt: "2026-08-17T17:55:18Z",
+    repoUrl: "https://github.com/kiranshay/ats-portal",
+    liveUrl: "https://psm-generator.web.app",
+    private: false
+  },
+  {
     name: "c4c-strategic-planning",
     description: "Real-time multi-user feedback board for the Counselors for Change board's strategic planning session — vanilla JS + Supabase backend.",
     category: "Advocacy",
