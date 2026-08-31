@@ -2,11 +2,51 @@
 // Categories, descriptions, and private flags are curated; everything else mirrors the GitHub API.
 window.REPOS = [
   {
+    name: "breathe-cc-comp-dashboard",
+    description: "Private participant compensation & enrollment dashboard for the BREATHE-CC cohort study. Authenticated access only.",
+    category: "Research",
+    language: "Python",
+    pushedAt: "2026-08-31T21:32:32Z",
+    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-comp-dashboard",
+    liveUrl: "https://aidanjmeyers.github.io/breathe-cc-comp-dashboard/",
+    private: true
+  },
+  {
+    name: "IEI-thesis-dashboard",
+    description: "Thesis Command Center — 33-week progress hub for the Rollins honors thesis \"Environmental Exposure and Childhood Asthma Outcomes: Developing an Integrated Exposure Index Using the BREATHE-CC Cohort.\" 12 graded components, 126 tasks, 27 sponsor meetings.",
+    category: "Research",
+    language: "TypeScript",
+    pushedAt: "2026-08-31T18:58:49Z",
+    repoUrl: "https://github.com/AidanJMeyers/IEI-thesis-dashboard",
+    liveUrl: "https://aidanjmeyers.github.io/IEI-thesis-dashboard/",
+    private: false
+  },
+  {
+    name: "ed-cotton-growth-dashboard",
+    description: "Cotton × Microcystis Field Log — single-page web app for Emma's cotton trial. Type the day's numbers, download a clean Excel workbook; weather auto-fills from plot coordinates. Replaces a fragile R + Power Query + VBA-macro workflow.",
+    category: "Research",
+    language: "HTML",
+    pushedAt: "2026-08-31T11:24:37Z",
+    repoUrl: "https://github.com/AidanJMeyers/ed-cotton-growth-dashboard",
+    liveUrl: "https://aidanjmeyers.github.io/ed-cotton-growth-dashboard/",
+    private: false
+  },
+  {
+    name: "psych-work-exam1",
+    description: "PSY 319 (Psychology of Work) Exam 1 study dashboard — Chapters 1–4 + 6 of Truxillo, Bauer & Erdogan. 76 study blocks, 217 vocab, 330+ practice questions plus an 80-item practice exam.",
+    category: "Study & Exam Prep",
+    language: "JavaScript",
+    pushedAt: "2026-08-26T12:49:54Z",
+    repoUrl: "https://github.com/AidanJMeyers/psych-work-exam1",
+    liveUrl: "https://aidanjmeyers.github.io/psych-work-exam1/",
+    private: false
+  },
+  {
     name: "coastal-bend-aq",
     description: "Coastal Bend Air Quality Pipeline — reproducible TCEQ TAMIS ingest for the 11-county Coastal Bend region (2015–2025). Melaram Lab, PI Dr. Rajesh Melaram.",
     category: "Research",
     language: "Python",
-    pushedAt: "2026-07-20T17:25:44Z",
+    pushedAt: "2026-08-26T23:00:53Z",
     repoUrl: "https://github.com/AidanJMeyers/coastal-bend-aq",
     liveUrl: "https://aidanjmeyers.github.io/coastal-bend-aq/",
     private: false
@@ -59,16 +99,6 @@ window.REPOS = [
     pushedAt: "2026-05-18T09:20:06Z",
     repoUrl: "https://github.com/AidanJMeyers/breathe-cc-data-summary",
     liveUrl: "",
-    private: true
-  },
-  {
-    name: "breathe-cc-comp-dashboard",
-    description: "Private participant compensation & enrollment dashboard for the BREATHE-CC cohort study. Authenticated access only.",
-    category: "Research",
-    language: "Python",
-    pushedAt: "2026-07-20T12:40:04Z",
-    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-comp-dashboard",
-    liveUrl: "https://aidanjmeyers.github.io/breathe-cc-comp-dashboard/",
     private: true
   },
   {

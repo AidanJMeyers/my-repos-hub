@@ -7,6 +7,9 @@
   const empty = document.getElementById("empty");
   const search = document.getElementById("q");
   const filtersEl = document.getElementById("filters");
+  const langSelect = document.getElementById("lang-filter");
+  const viewGridBtn = document.getElementById("view-grid");
+  const viewListBtn = document.getElementById("view-list");
   const statsEl = document.getElementById("stats");
   const themeBtn = document.getElementById("theme-toggle");
 
@@ -46,6 +49,33 @@
     render();
   });
 
+  // ───── Language filter ─────
+  let activeLanguage = "";
+  const languages = Array.from(new Set(repos.map(r => r.language).filter(Boolean))).sort();
+  languages.forEach(l => {
+    const opt = document.createElement("option");
+    opt.value = l; opt.textContent = l;
+    langSelect.appendChild(opt);
+  });
+  langSelect.addEventListener("change", () => {
+    activeLanguage = langSelect.value;
+    render();
+  });
+
+  // ───── View mode toggle ─────
+  const storedView = localStorage.getItem("view") || "grid";
+  setView(storedView);
+  viewGridBtn.addEventListener("click", () => setView("grid"));
+  viewListBtn.addEventListener("click", () => setView("list"));
+  function setView(mode) {
+    localStorage.setItem("view", mode);
+    grid.classList.toggle("list-view", mode === "list");
+    viewGridBtn.classList.toggle("active", mode === "grid");
+    viewListBtn.classList.toggle("active", mode === "list");
+    viewGridBtn.setAttribute("aria-pressed", mode === "grid");
+    viewListBtn.setAttribute("aria-pressed", mode === "list");
+  }
+
   // ───── Format helpers ─────
   function fmtDate(iso) {
     if (!iso) return "";
@@ -70,6 +100,7 @@
     const q = (search.value || "").trim().toLowerCase();
     const filtered = repos.filter(r => {
       if (activeCategory !== "All" && r.category !== activeCategory) return false;
+      if (activeLanguage && r.language !== activeLanguage) return false;
       if (!q) return true;
       const hay = `${r.name} ${r.description} ${r.category} ${r.language || ""}`.toLowerCase();
       return hay.includes(q);
