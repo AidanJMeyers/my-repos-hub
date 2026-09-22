@@ -2,11 +2,31 @@
 // Categories, descriptions, and private flags are curated; everything else mirrors the GitHub API.
 window.REPOS = [
   {
+    name: "ed-cotton-growth-dashboard",
+    description: "Cotton × Microcystis Field Log — single-page web app for Emma's cotton trial. Type the day's numbers, download a clean Excel workbook; weather auto-fills from plot coordinates. Replaces a fragile R + Power Query + VBA-macro workflow.",
+    category: "Research",
+    language: "HTML",
+    pushedAt: "2026-09-21T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/ed-cotton-growth-dashboard",
+    liveUrl: "https://aidanjmeyers.github.io/ed-cotton-growth-dashboard/",
+    private: false
+  },
+  {
+    name: "PSY395-Lecture-Material",
+    description: "PSY 395 · Psychology of Aging (Dr. Lindsey Held, Rollins Fall 2026) study dashboard — per-quiz blocks built directly from the annotated lecture slides. Quizzes 1 & 2 built; Q3–Q5 queued.",
+    category: "Study & Exam Prep",
+    language: "JavaScript",
+    pushedAt: "2026-09-21T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/PSY395-Lecture-Material",
+    liveUrl: "https://aidanjmeyers.github.io/PSY395-Lecture-Material/",
+    private: false
+  },
+  {
     name: "breathe-cc-comp-dashboard",
     description: "Private participant compensation & enrollment dashboard for the BREATHE-CC cohort study. Authenticated access only.",
     category: "Research",
     language: "Python",
-    pushedAt: "2026-08-31T21:32:32Z",
+    pushedAt: "2026-09-21T00:00:00Z",
     repoUrl: "https://github.com/AidanJMeyers/breathe-cc-comp-dashboard",
     liveUrl: "https://aidanjmeyers.github.io/breathe-cc-comp-dashboard/",
     private: true
@@ -16,19 +36,9 @@ window.REPOS = [
     description: "Thesis Command Center — 33-week progress hub for the Rollins honors thesis \"Environmental Exposure and Childhood Asthma Outcomes: Developing an Integrated Exposure Index Using the BREATHE-CC Cohort.\" 12 graded components, 126 tasks, 27 sponsor meetings.",
     category: "Research",
     language: "TypeScript",
-    pushedAt: "2026-08-31T18:58:49Z",
+    pushedAt: "2026-09-10T00:00:00Z",
     repoUrl: "https://github.com/AidanJMeyers/IEI-thesis-dashboard",
     liveUrl: "https://aidanjmeyers.github.io/IEI-thesis-dashboard/",
-    private: false
-  },
-  {
-    name: "ed-cotton-growth-dashboard",
-    description: "Cotton × Microcystis Field Log — single-page web app for Emma's cotton trial. Type the day's numbers, download a clean Excel workbook; weather auto-fills from plot coordinates. Replaces a fragile R + Power Query + VBA-macro workflow.",
-    category: "Research",
-    language: "HTML",
-    pushedAt: "2026-08-31T11:24:37Z",
-    repoUrl: "https://github.com/AidanJMeyers/ed-cotton-growth-dashboard",
-    liveUrl: "https://aidanjmeyers.github.io/ed-cotton-growth-dashboard/",
     private: false
   },
   {
@@ -46,7 +56,7 @@ window.REPOS = [
     description: "Coastal Bend Air Quality Pipeline — reproducible TCEQ TAMIS ingest for the 11-county Coastal Bend region (2015–2025). Melaram Lab, PI Dr. Rajesh Melaram.",
     category: "Research",
     language: "Python",
-    pushedAt: "2026-08-26T23:00:53Z",
+    pushedAt: "2026-09-20T00:00:00Z",
     repoUrl: "https://github.com/AidanJMeyers/coastal-bend-aq",
     liveUrl: "https://aidanjmeyers.github.io/coastal-bend-aq/",
     private: false
