@@ -2,13 +2,103 @@
 // Categories, descriptions, and private flags are curated; everything else mirrors the GitHub API.
 window.REPOS = [
   {
+    name: "breathe-cc-comp-dashboard",
+    description: "Private participant compensation & enrollment dashboard for the BREATHE-CC cohort study. Authenticated access only.",
+    category: "Research",
+    language: "Python",
+    pushedAt: "2026-12-09T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-comp-dashboard",
+    liveUrl: "https://aidanjmeyers.github.io/breathe-cc-comp-dashboard/",
+    private: true
+  },
+  {
     name: "ed-cotton-growth-dashboard",
     description: "Cotton × Microcystis Field Log — single-page web app for Emma's cotton trial. Type the day's numbers, download a clean Excel workbook; weather auto-fills from plot coordinates. Replaces a fragile R + Power Query + VBA-macro workflow.",
     category: "Research",
     language: "HTML",
-    pushedAt: "2026-09-21T00:00:00Z",
+    pushedAt: "2026-12-09T00:00:00Z",
     repoUrl: "https://github.com/AidanJMeyers/ed-cotton-growth-dashboard",
     liveUrl: "https://aidanjmeyers.github.io/ed-cotton-growth-dashboard/",
+    private: false
+  },
+  {
+    name: "c4c-connecting-portal",
+    description: "Counselors for Change \"Connections 4 Change\" portal — Supabase-backed community-connection hub with branded Google Workspace email. Pre-launch (`live: false`) pending email + legal review.",
+    category: "Advocacy",
+    language: "HTML",
+    pushedAt: "2026-12-08T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/c4c-connecting-portal",
+    liveUrl: "https://connections.counselorsforchange.org/",
+    private: false
+  },
+  {
+    name: "balamuthia-data",
+    description: "Private research data repository for a Balamuthia (brain-eating amoeba) data project. Internal access only.",
+    category: "Research",
+    language: null,
+    pushedAt: "2026-12-08T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/balamuthia-data",
+    liveUrl: "https://aidanjmeyers.github.io/balamuthia-data/",
+    private: true
+  },
+  {
+    name: "ayoub-genetics-final",
+    description: "BIO 308 Genetics final dashboard built for Ayoub (Dr. Brannock): 60 pts on Unit 4 + 40 pts cumulative on Exams 1–3. KaTeX equations, population-genetics tools, flagged exam-key issues.",
+    category: "Tutoring",
+    language: "JavaScript",
+    pushedAt: "2026-12-07T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/ayoub-genetics-final",
+    liveUrl: "https://aidanjmeyers.github.io/ayoub-genetics-final/",
+    private: false
+  },
+  {
+    name: "breathe-cc-monitoring-pipeline",
+    description: "Private TCEQ air-monitoring pipeline supporting the Integrated Exposure Index (IEI) outdoor sub-index for the BREATHE-CC cohort. Honors-thesis Aim 2 — stable, hourly, QC-aware time series re-derivable at any address.",
+    category: "Research",
+    language: "Python",
+    pushedAt: "2026-12-07T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-monitoring-pipeline",
+    liveUrl: "https://aidanjmeyers.github.io/breathe-cc-monitoring-pipeline/",
+    private: true
+  },
+  {
+    name: "psych-work-exam1",
+    description: "PSY 319 (Psychology of Work) Exam 1 study dashboard — Chapters 1–4 + 6 of Truxillo, Bauer & Erdogan. 76 study blocks, 217 vocab, 330+ practice questions plus an 80-item practice exam.",
+    category: "Study & Exam Prep",
+    language: "JavaScript",
+    pushedAt: "2026-12-07T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/psych-work-exam1",
+    liveUrl: "https://aidanjmeyers.github.io/psych-work-exam1/",
+    private: false
+  },
+  {
+    name: "MA-Astronomy-Final",
+    description: "AST 1002 Astronomy final dashboard for an MA tutoring client — 16 slide chapters, 274 past quiz questions, Finals A & B, cram sheet; per-block takeaway + keyNote fields.",
+    category: "Tutoring",
+    language: "JavaScript",
+    pushedAt: "2026-12-06T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/MA-Astronomy-Final",
+    liveUrl: "https://aidanjmeyers.github.io/MA-Astronomy-Final/",
+    private: false
+  },
+  {
+    name: "MA-Chem2-LectureFinal",
+    description: "General Chemistry II lecture final dashboard for an MA tutoring client — Chapters 14–19 + 25, two practice finals, source-tagged past questions, optional NSFW mnemonics on request.",
+    category: "Tutoring",
+    language: "JavaScript",
+    pushedAt: "2026-12-02T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/MA-Chem2-LectureFinal",
+    liveUrl: "https://aidanjmeyers.github.io/MA-Chem2-LectureFinal/",
+    private: false
+  },
+  {
+    name: "MA-Chem2-LabFinal",
+    description: "General Chemistry II lab final companion dashboard for the same MA client — lab-technique walkthroughs and practice items complementing the lecture final.",
+    category: "Tutoring",
+    language: "JavaScript",
+    pushedAt: "2026-12-02T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/MA-Chem2-LabFinal",
+    liveUrl: "https://aidanjmeyers.github.io/MA-Chem2-LabFinal/",
     private: false
   },
   {
@@ -22,16 +112,6 @@ window.REPOS = [
     private: false
   },
   {
-    name: "breathe-cc-comp-dashboard",
-    description: "Private participant compensation & enrollment dashboard for the BREATHE-CC cohort study. Authenticated access only.",
-    category: "Research",
-    language: "Python",
-    pushedAt: "2026-09-21T00:00:00Z",
-    repoUrl: "https://github.com/AidanJMeyers/breathe-cc-comp-dashboard",
-    liveUrl: "https://aidanjmeyers.github.io/breathe-cc-comp-dashboard/",
-    private: true
-  },
-  {
     name: "IEI-thesis-dashboard",
     description: "Thesis Command Center — 33-week progress hub for the Rollins honors thesis \"Environmental Exposure and Childhood Asthma Outcomes: Developing an Integrated Exposure Index Using the BREATHE-CC Cohort.\" 12 graded components, 126 tasks, 27 sponsor meetings.",
     category: "Research",
@@ -42,13 +122,13 @@ window.REPOS = [
     private: false
   },
   {
-    name: "psych-work-exam1",
-    description: "PSY 319 (Psychology of Work) Exam 1 study dashboard — Chapters 1–4 + 6 of Truxillo, Bauer & Erdogan. 76 study blocks, 217 vocab, 330+ practice questions plus an 80-item practice exam.",
-    category: "Study & Exam Prep",
+    name: "skye-learning-exam1",
+    description: "Behavior Analysis Exam 1 dashboard for Skye — Chapters 2–4 (Madden EPUB). Tight-depth blocks with book figures, exam-focused walkthrough; desktop-optimized.",
+    category: "Tutoring",
     language: "JavaScript",
-    pushedAt: "2026-08-26T12:49:54Z",
-    repoUrl: "https://github.com/AidanJMeyers/psych-work-exam1",
-    liveUrl: "https://aidanjmeyers.github.io/psych-work-exam1/",
+    pushedAt: "2026-09-22T00:00:00Z",
+    repoUrl: "https://github.com/AidanJMeyers/skye-learning-exam1",
+    liveUrl: "https://aidanjmeyers.github.io/skye-learning-exam1/",
     private: false
   },
   {
